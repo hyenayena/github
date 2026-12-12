@@ -1,0 +1,10 @@
+# The github module keeps no data of its own; its tokens live in the account module. Only the user edits this file.
+[ask write]
+/src/secret.ts
+/src/client.ts
+/src/guard.ts
+/src/files.ts
+/src/auth.ts
+
+[deny export]
+@**

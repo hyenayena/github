@@ -1,0 +1,22 @@
+{
+	"name": "github",
+	"version": "0.1.0",
+	"category": "integration",
+	"description": "GitHub from yena: pull requests, issues, Actions runs, releases, search and the REST API, with tokens kept in the account module",
+	"runtime": "node",
+	"entry": "src/index.ts",
+	"skill": "SKILL.md",
+	"credentials": {
+		"github": "read"
+	},
+	"dependencies": {
+		"core": {
+			"source": "core",
+			"version": "^0.23.35"
+		},
+		"http": {
+			"source": "http",
+			"version": "^0.4.5"
+		}
+	}
+}
