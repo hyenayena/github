@@ -22,10 +22,12 @@ accounts. Its token stays in the account module: you never see it, never ask for
    `github pr create "<title>" --dir /workplace/<project> -F /tmp/…/body.md [--base <branch>] [--draft]`.
    Short bodies can go inline: `-b "<text>"` (quoted). The head defaults to the checkout's branch, the base to the
    repository's default branch.
-3. `github pr checks <n> --dir …` for CI; `github run view <id>` and `github run log <job-id>` for a failure.
+3. `github pr checks <n> --dir …` for CI; `github run view <id>` and `github run log <job-id>` for a failure
+   (the last 200 lines; `--tail 0` for all of it, in parts with `--from`).
 
 Other: `github pr list|view|diff|comment|review|edit|merge|close|reopen|ready`, `github issue list|view|create|edit|comment|close|reopen`,
 `github run list|view|log|rerun|cancel`, `github release list|view|create`, `github search repos|issues|code <query>…`,
+`github repo view|list [owner]`,
 `github api get <path>` for anything else to read. `help github <sub>` gives every option.
 
 ## Rules
