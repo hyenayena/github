@@ -6,7 +6,7 @@ GitHub from yena: pull requests, issues, Actions runs and logs, releases, search
 |---|---|
 | Category | `integration` |
 | Commands | `github` |
-| Skill | [SKILL.md](SKILL.md), how an assistant uses it |
+| Skill | [skills/github/SKILL.md](skills/github/SKILL.md), how an assistant uses it |
 | Depends on | `core` (kit), `http` (`createHttpClient`: timeouts, size caps, private addresses refused); `git` on `PATH` |
 | Credentials | `github: read`, from the account module through the host (not an import) |
 | Data | none (`.yenarules`: `[deny export] @**`) |
