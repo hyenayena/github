@@ -1,6 +1,7 @@
 ---
 name: github
 description: Work on GitHub from yena - open, read, review and merge pull requests, issues, Actions runs and logs, releases, search, and REST API reads - through the github console command, acting as one of the user's GitHub accounts. Use whenever the task needs GitHub (a PR for pushed work, CI results, an issue), instead of gh, curl or a token.
+commands: github
 ---
 
 # GitHub through yena

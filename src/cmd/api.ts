@@ -61,7 +61,7 @@ export async function runApi(args: string[], ctx: CommandContext, deps: Deps): P
 		try {
 			shown = JSON.stringify(JSON.parse(reply.text), null, 2);
 		} catch {
-			// Not JSON: shown as it came.
+			// quiet: not JSON: shown as it came.
 		}
 		return ctx.print(untrusted(`GET ${path.slice(0, 120)} → ${reply.status}`, shown, from));
 	}
@@ -99,7 +99,7 @@ export async function runApi(args: string[], ctx: CommandContext, deps: Deps): P
 		try {
 			shown = JSON.stringify(JSON.parse(reply.text), null, 2);
 		} catch {
-			// Not JSON: shown as it came.
+			// quiet: not JSON: shown as it came.
 		}
 		return ctx.print(untrusted(`${method} ${path.slice(0, 120)} → ${reply.status}`, shown));
 	}

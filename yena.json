@@ -1,11 +1,12 @@
 {
 	"name": "github",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"category": "integration",
 	"description": "GitHub from yena: pull requests, issues, Actions runs, releases, search and the REST API, with tokens kept in the account module",
 	"runtime": "node",
 	"entry": "src/index.ts",
-	"skill": "SKILL.md",
+	"host": "^0.11.7",
+	"skills": ["skills/github/SKILL.md"],
 	"credentials": {
 		"github": "read"
 	},
